@@ -1,0 +1,29 @@
+[
+    {
+        "group": "org.apache.logging.log4j",
+        "artifact": "log4j-core",
+        "latest_version": "2.20.0",
+        "vulnerable_version_ranges": [
+            "2.0.0 - 2.14.1"
+        ],
+        "fix_recommendation": "Upgrade to 2.17.1+"
+    },
+    {
+        "group": "com.fasterxml.jackson.core",
+        "artifact": "jackson-databind",
+        "latest_version": "2.15.0",
+        "vulnerable_version_ranges": [
+            "2.0.0 - 2.9.10"
+        ],
+        "fix_recommendation": "Upgrade to 2.10.0+"
+    },
+    {
+        "group": "org.springframework",
+        "artifact": "spring-webmvc",
+        "latest_version": "6.0.8",
+        "vulnerable_version_ranges": [
+            "5.0.0 - 5.3.18"
+        ],
+        "fix_recommendation": "Upgrade to 5.3.19+"
+    }
+]
